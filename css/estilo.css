@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+body{
+    background-color:#eba9ca;
+    font-family: "Pacifico", cursive;
+    margin: 0px;
+}
+
+p{
+    font-size: 20px;
+    color: #4b2244;
+}
+.sobreNosotros{
+    background-color: #f7c1e1;
+    display: flex;
+    padding: 30px;
+}
+
+
+.card{
+    background-color: #f7c1e1;
+    width: 250px;
+    border-radius:15px ;
+    box-shadow: 12px 10px 45px 0px rgba(0,0,0,0.43);
+    -webkit-box-shadow: 12px 10px 45px 0px rgba(0,0,0,0.43);
+    -moz-box-shadow: 12px 10px 45px 0px rgba(0,0,0,0.43);
+    padding:10px ;
+
+}
+
+h3{
+    font-size: 17px;
+}
+
+button{
+    margin: 10px;
+    width: 90% ;
+    height: 35px;
+    border: rgb(58, 30, 50) 3px solid;
+    border-radius: 5px;
+
+}
+
+.imgFlor{
+    border-radius: 10px;
+}
+
+.mostrarCards{
+    display:flex;
+    justify-content:space-around;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f7c1e1;
+    position:sticky;
+    top:0px ;
+}
+
+.enlaces{
+    display: flex;
+    list-style: none;
+    width: 450px;
+    justify-content: space-between;
+}
+
+footer{
+    background-color: #f7c1e1;
+    height: 100%;
+}
+
+footer p{
+    margin: 0;
+    text-align: center;
+    margin-top: 45px;
+}
